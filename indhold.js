@@ -26,7 +26,7 @@ window.CONFIG = {
 
     /* tallene i toppen – ret "tal" og "tekst". Fjern en linje for at fjerne et tal. */
     noegletal: [
-      { tal: "250+",  tekst: "medlemmer" },
+      { tal: "260+",  tekst: "medlemmer" },
       { tal: "1",     tekst: "event om måneden" },
       { tal: "0 kr.", tekst: "for at være med" }
     ],
