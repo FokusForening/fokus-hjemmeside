@@ -80,6 +80,11 @@ window.CONFIG = {
        { billede: "Olivia3.jpg", tekst: "" },
        { billede: "Olivia4.jpg", tekst: "" },
        { billede: "Olivia5.jpg", tekst: "" },
+      { billede: "vagabundus1.jpg", tekst: "" },
+      { billede: "vagabundus2.jpg", tekst: "" },
+      { billede: "vagabundus3.jpg", tekst: "" },
+      { billede: "vagabundus4.jpg", tekst: "" },
+      { billede: "vagabundus5.jpg", tekst: "" },
   ],
 
   /* --- DATAPOLITIK --- {{mail}} bliver erstattet af kontaktmailen ovenfor */
