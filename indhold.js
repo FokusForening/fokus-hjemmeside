@@ -65,10 +65,10 @@ window.CONFIG = {
 
   /* --- BESTYRELSE --- foto: "" eller filnavn, fx "anna.jpg" (upload billedet ved siden af denne fil) */
   bestyrelse: [
-    { navn: "Gustav Falgren", rolle: "Forperson",         foto: "" },
-    { navn: "Tristan Garde Abildgaard", rolle: "Næstforperson",     foto: "" },
-    { navn: "Karl Korfix Barlebo", rolle: "Kasserer",          foto: "" },
-    { navn: "Kasper Holte Nielsen", rolle: "Bestyrelsesmedlem", foto: "" }
+    { navn: "Gustav Falgren", rolle: "Forperson",         foto: "gustav.bestyrelse.JPG" },
+    { navn: "Tristan Garde Abildgaard", rolle: "Næstforperson",     foto: "tristan.bestyrelse.JPG" },
+    { navn: "Karl Korfix Barlebo", rolle: "Kasserer",          foto: "karl.bestyrelse.JPG" },
+    { navn: "Kasper Holte Nielsen", rolle: "Bestyrelsesmedlem", foto: "kasper.bestyrelse.JPG" }
   ],
 
   /* --- GALLERI (tidligere events) ---
